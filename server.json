@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/openapiguard-x402",
+  "description": "OpenAPI 3.0/3.1 & Swagger AI-agent readiness, x402 schema & OWASP API security firewall via x402 ($0.002), Streamable HTTP MCP & stdio CLI.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/openapiguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://openapiguard.psyverse.fun/mcp"
+    }
+  ]
+}

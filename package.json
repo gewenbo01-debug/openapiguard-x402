@@ -1,0 +1,30 @@
+{
+  "name": "openapiguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic sub-5ms OpenAPI 3.0/3.1 & Swagger AI-Agent Readiness, x402 Schema & OWASP API Security Firewall via x402 ($0.002 Base USDC), MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "openapiguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "openapi",
+    "swagger",
+    "owasp-api-security",
+    "ai-agent-tools",
+    "llm-schema",
+    "claude-code-hook",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
