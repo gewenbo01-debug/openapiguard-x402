@@ -11,6 +11,8 @@ Deterministic sub-5ms OpenAPI 3.0/3.1 & Swagger AI-Agent Readiness, x402 Schema 
 - **Support / Payment:** [psyverse.fun/payment](https://psyverse.fun/payment)
 
 [![OpenAPIGuard x402 MCP](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/openapiguard-x402/badge.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/openapiguard-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-openapiguard-x402-a4189629/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-openapiguard-x402-a4189629)
+
 
 ## Quick Start
 
